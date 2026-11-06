@@ -6,6 +6,8 @@ For example, if your pack's id is `example` you would use something like: `"exam
 Additionally, the id you use for a Resource Location contains the name of the path to the file and the name of it
 So you can have it as: `"example:sub_folder/id"`
 
+Best practice is to include the subfolders for the id but it isn't required, so long as the ids match each other they can be anything you want
+
 # Tags
 Now, for the tag option, if there is no colon in the string, it will read it like a tag. Tags pull a pool from whatever type it is trying to read and returns one of results from that pool
 
