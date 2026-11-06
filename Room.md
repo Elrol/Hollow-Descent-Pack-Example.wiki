@@ -30,3 +30,12 @@ This is a exact layout of a room to be generated using [Key Sets](https://github
 	}
 }
 ```
+
+# File Contents
+`"type"`: This must be `"room"` or it won't be read properly
+
+`"id"`: This is the [Resource Location](https://github.com/Elrol/Hollow-Descent-Pack-Example/wiki/Resource-Location) to use as the room id
+
+`"dimensions"`: This is simply how many normal rooms this has in each direction. Using [2,1] would create a room that is two rooms wide and one room tall.
+
+`"footprint"`: This is a Layout of which rooms in the dimensions are actually part of the room. Using `" "` for portions that don't contain a room and a `"O"` for portions that do. 
