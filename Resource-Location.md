@@ -1,12 +1,12 @@
 # Description
 A Resource Location is simply a string used to identify various things in the pack, that contains either a namespace and an id, or a singular tag string
 
-#IDs
+# IDs
 For example, if your pack's id is `example` you would use something like: `"example:id"`
 Additionally, the id you use for a Resource Location contains the name of the path to the file and the name of it
 So you can have it as: `"example:sub_folder/id"`
 
-#Tags
+# Tags
 Now, for the tag option, if there is no colon in the string, it will read it like a tag. Tags pull a pool from whatever type it is trying to read and returns one of results from that pool
 
 For example, using `"starting"` when specifying a starting room, will grab the room pool for the `"starting"` room tag and return a single room for the level to use. 
