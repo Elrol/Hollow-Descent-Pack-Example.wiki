@@ -6,10 +6,12 @@ The way pools are used, is it adds the total weight up for the full contents of 
 # Example
 ```json
 {
-    "example:floors/clean": 1
+    "example:floors/clean": 2
     "example:floors/cracked": 1
-    "floor": 1
+    "floor": 5
     "example:floors/mossy": 1
     "example:floors/burnt": 1
 }
 ```
+
+For this example, there would be a 2/10 (20%) chance for it to pull the clean floor, 1/10 (10%) chance for it to pull the cracked, mossy, and burnt floors, and 5/10 (50%) chance for it to be a tile that has the `"floor"` tag on it
