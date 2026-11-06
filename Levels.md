@@ -40,6 +40,6 @@ When the level is generated, it will pull a room from the starting pool and use 
 
 `"room_pool"`: This is another [Pool](https://github.com/Elrol/Hollow-Descent-Pack-Example/wiki/Pool) object containing all of the rooms you want the level to have, outside of the starting and ending pools
 
-`"ending_pool": This is also a [Pool](https://github.com/Elrol/Hollow-Descent-Pack-Example/wiki/Pool) object that has all of the rooms you want to be allowed for the ending of the floor
+`"ending_pool"`: This is also a [Pool](https://github.com/Elrol/Hollow-Descent-Pack-Example/wiki/Pool) object that has all of the rooms you want to be allowed for the ending of the floor
 
 `"level_tags"`: This is a pool for the tags, specifying any here will create the tag if it doesn't exist and allow you to use that tag in other places when creating [Resource Locations](https://github.com/Elrol/Hollow-Descent-Pack-Example/wiki/Resource-Location) for levels
