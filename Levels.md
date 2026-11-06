@@ -8,22 +8,27 @@ When the level is generated, it will pull a room from the starting pool and use 
 ```json
 {
 	"type": "level",
-	"id": "hollow_descent:level_one",
+	"id": "example:level_1",
 	"path_length": 10,
 	"starting_pool": {
 		"starting_room": 1
 	},
 	"room_pool": {
-		"hollow_descent:test_room_02": 1,
-		"hollow_descent:test_room_03": 1,
-		"hollow_descent:3x3/test_room_04": 1,
-		"hollow_descent:2x2/test_room_05": 1
+		"example:room_01": 1,
+		"example:room_02": 1,
+		"example:room_03": 3,
+		"example:3x3/room_04": 1,
+		"example:2x2/room_05": 1
 	},
 	"ending_pool": {
-		"hollow_descent:ending/test_ending_01": 1
+		"example:ending/ending_01": 1
 	},
 	"level_tags": {
 		"level_one": 1
 	}
 }
 ```
+
+# Level File Contents
+`"type"`: This must be `"level"` for this file type for the pack manager to load it properly
+`"id"`: This must be a unique [Resource Location](https://github.com/Elrol/Hollow-Descent-Pack-Example/wiki/Resource-Location) for a level
